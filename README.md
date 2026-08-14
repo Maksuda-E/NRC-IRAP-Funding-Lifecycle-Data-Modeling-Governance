@@ -21,18 +21,19 @@ I was responsible for developing the Recipient Auditing & Governance component o
 Power BI | Power Query | DAX | Dimensional Modeling | Star Schema | Data Governance | Data Analysis
 
 ## Key Skills Demonstrated
-Data Modeling
-Data Transformation
-Power BI Dashboard Development
-DAX
-Risk & Compliance Analysis
-Data Governance
-Dimensional Modeling
-Data Visualization
-Government Open Data Analysis
-Dataset
+- Data Modeling
+- Data Transformation
+- Power BI Dashboard Development
+- DAX
+- Risk & Compliance Analysis
+- Data Governance
+- Dimensional Modeling
+- Data Visualization
+- Government Open Data Analysis
 
-## Canada Open Data — Grants and Contributions (2023–2024)
+## Dataset
+
+Canada Open Data — Grants and Contributions (2023–2024)
 
 
 ## Project Outcome
