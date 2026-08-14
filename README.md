@@ -8,13 +8,13 @@ The solution organizes funding data across five business processes: Grant Applic
 
 I was responsible for developing the Recipient Auditing & Governance component of the project.
 
-Designed the Fact_Audit table and supporting dimension relationships.
-Created Risk Level, Compliance Flag, and Documentation Status classifications.
-Used Power Query to prepare and structure audit-related data.
-Implemented a star-schema model with shared dimensions.
-Created DAX measures for Audit Count, Audit Events, and Distinct Agreements Audited.
-Managed active and inactive date relationships using USERELATIONSHIP().
-Developed an Audit Performance & Risk Overview dashboard to analyze audit activity, risk levels, and program-level patterns.
+- Designed the Fact_Audit table and supporting dimension relationships.
+- Created Risk Level, Compliance Flag, and Documentation Status classifications.
+- Used Power Query to prepare and structure audit-related data.
+- Implemented a star-schema model with shared dimensions.
+- Created DAX measures for Audit Count, Audit Events, and Distinct Agreements Audited.
+- Managed active and inactive date relationships using USERELATIONSHIP().
+- Developed an Audit Performance & Risk Overview dashboard to analyze audit activity, risk levels, and program-level patterns.
 
 ## Technologies
 
